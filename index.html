@@ -1,0 +1,2014 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Meta-Tags 1:1 aus Scraping (home.md) -->
+<title>KH Leasing – Klaus Heumader</title>
+<meta name="description" content="Die KH Leasing kümmert sich um Ihr Anliegen. Wir bieten ein umfangreiches Leistungsspektrum zu starken Konditionen. Durch Leasing steigern Sie Ihre Effizienz und Flexibilität bei gleichzeitig minimalem Risiko.">
+<meta name="robots" content="noodp">
+<meta property="og:title" content="KH Leasing – Klaus Heumader">
+<meta property="og:description" content="Die KH Leasing kümmert sich um Ihr Anliegen. Wir bieten ein umfangreiches Leistungsspektrum zu starken Konditionen. Durch Leasing steigern Sie Ihre Effizienz und Flexibilität bei gleichzeitig minimalem Risiko.">
+<meta property="og:url" content="https://kh-leasing.de/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="KH Leasing">
+<meta property="og:image" content="https://kh-leasing.de/wp-content/uploads/2016/02/home-bild.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="KH Leasing – Klaus Heumader">
+<meta name="twitter:description" content="Die KH Leasing kümmert sich um Ihr Anliegen. Wir bieten ein umfangreiches Leistungsspektrum zu starken Konditionen. Durch Leasing steigern Sie Ihre Effizienz und Flexibilität bei gleichzeitig minimalem Risiko.">
+<meta name="twitter:image" content="https://kh-leasing.de/wp-content/uploads/2016/02/home-bild.jpg">
+
+<!-- Favicon aus logo-info.md -->
+<!-- TODO: Favicon lokal ablegen, dann: <link rel="icon" href="../logo/logo.png"> -->
+<link rel="icon" href="https://kh-leasing.de/wp-content/uploads/2016/02/logo.png">
+
+<!-- Google Fonts: Fraunces (Serif Display) + IBM Plex Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════
+   CUSTOM PROPERTIES
+═══════════════════════════════════ */
+:root {
+  --cream:    #f6f0e4;
+  --cream-2:  #ecddbf;
+  --paper:    #fbf7ee;
+  --ink:      #0f2238;
+  --ink-2:    #1d3657;
+  --muted:    #6a7689;
+  --dim:      #93805f;
+  --rule:     #d9c9a5;
+  --rule-lt:  #e9dcbf;
+  --blue:     #163963;
+  --blue-2:   #0f2a4b;
+  --blue-soft:#e5ecf4;
+  --amber:    #c8963a;
+  --amber-dim:#9e7328;
+  --serif:    "Fraunces", "Times New Roman", serif;
+  --mono:     "IBM Plex Mono", ui-monospace, monospace;
+  --max-w:    1280px;
+  --pad-x:    32px;
+}
+
+/* ═══════════════════════════════════
+   RESET & BASE
+═══════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  font-optical-sizing: auto;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* ═══════════════════════════════════
+   UTILITIES
+═══════════════════════════════════ */
+.mono {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 1s cubic-bezier(.2,.7,.3,1), transform 1s cubic-bezier(.2,.7,.3,1);
+}
+.reveal.in { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: .12s; }
+.reveal.d2 { transition-delay: .24s; }
+.reveal.d3 { transition-delay: .36s; }
+.reveal.d4 { transition-delay: .48s; }
+
+/* ═══════════════════════════════════
+   SCROLL PROGRESS BAR
+═══════════════════════════════════ */
+.prog {
+  position: fixed;
+  left: 0; top: 0;
+  height: 2px;
+  background: var(--amber);
+  width: 0;
+  z-index: 100;
+  transition: width .1s linear;
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════
+   NAVIGATION (Chrome)
+═══════════════════════════════════ */
+.chrome {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 60;
+  pointer-events: none;
+}
+.chrome-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 20px var(--pad-x);
+  pointer-events: auto;
+  background: linear-gradient(to bottom, rgba(246,240,228,.94), rgba(246,240,228,0));
+  backdrop-filter: saturate(130%) blur(10px);
+  -webkit-backdrop-filter: saturate(130%) blur(10px);
+}
+
+/* Logo / Wortmarke */
+.wm {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.wm .logo-img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+/* Fallback CSS-Siegel, falls Logo nicht lädt */
+.wm .seal {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, var(--amber), var(--amber-dim) 60%, var(--blue-2) 100%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.2), 0 0 0 1px rgba(22,57,99,.12);
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.wm .seal::before {
+  content: "KH";
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 11px;
+  color: var(--paper);
+  font-style: italic;
+  letter-spacing: .02em;
+}
+.wm .wordmark { font-family: var(--serif); font-weight: 500; font-size: 19px; letter-spacing: -.005em; line-height: 1; }
+.wm .wordmark small {
+  display: block;
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .16em;
+  color: var(--muted);
+  font-weight: 400;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Desktop Nav */
+.nav-c {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+}
+.nav-c a {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  padding: 10px 12px;
+  color: var(--ink-2);
+  position: relative;
+  transition: color .3s;
+}
+.nav-c a::before { content: attr(data-n); color: var(--dim); margin-right: 7px; }
+.nav-c a:hover { color: var(--blue); }
+.nav-c a:hover::before { color: var(--amber); }
+
+/* CTA rechts */
+.chrome-cta { display: flex; gap: 12px; align-items: center; }
+.chrome-cta .hours {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .12em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.btn-nav {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  background: var(--blue);
+  color: var(--cream);
+  transition: background .25s, color .25s;
+  border: none; cursor: pointer;
+}
+.btn-nav:hover { background: var(--amber); color: var(--ink); }
+
+/* Hamburger (Mobile) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 80;
+  pointer-events: auto;
+}
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: var(--ink);
+  transition: transform .35s, opacity .35s;
+  transform-origin: center;
+}
+.hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* Mobile Menu Overlay */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--paper);
+  z-index: 55;
+  padding: 100px var(--pad-x) 48px;
+  flex-direction: column;
+  gap: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: var(--serif);
+  font-size: clamp(32px, 8vw, 56px);
+  font-weight: 300;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule-lt);
+  line-height: 1.2;
+  transition: color .3s;
+}
+.mobile-menu a:hover { color: var(--blue); }
+.mobile-menu .m-contact {
+  margin-top: 32px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .1em;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mobile-menu .m-contact a {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .1em;
+  border: none;
+  padding: 0;
+  color: var(--blue);
+}
+
+@media (max-width: 860px) {
+  .nav-c { display: none; }
+  .chrome-cta .hours { display: none; }
+  .btn-nav { display: none; }
+  .hamburger { display: flex; }
+}
+
+/* ═══════════════════════════════════
+   HERO
+═══════════════════════════════════ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  padding: 130px var(--pad-x) 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  overflow: hidden;
+  isolation: isolate;
+  max-width: 100%;
+}
+.hero::after {
+  content: "";
+  position: absolute; inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(1000px 500px at 80% 20%, rgba(22,57,99,.07), transparent 60%),
+    linear-gradient(180deg, transparent 70%, color-mix(in oklab, var(--cream) 85%, #000) 100%);
+}
+
+.hero-left {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+}
+.hero-kicker {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.hero-kicker::before { content: ""; width: 28px; height: 1px; background: var(--blue); }
+
+.hero-h {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(44px, 8vw, 112px);
+  line-height: .92;
+  letter-spacing: -.03em;
+  color: var(--ink);
+  font-variation-settings: "opsz" 144;
+}
+.hero-h .line { display: block; overflow: hidden; }
+.hero-h .line span {
+  display: inline-block;
+  transform: translateY(110%);
+  opacity: 0;
+  transition: transform 1.4s cubic-bezier(.2,.7,.1,1), opacity 1.4s;
+}
+.hero-h.in .line span { transform: translateY(0); opacity: 1; }
+.hero-h .line:nth-child(2) span { transition-delay: .14s; }
+.hero-h .line:nth-child(3) span { transition-delay: .28s; }
+.hero-h i { font-style: italic; color: var(--amber-dim); font-weight: 400; }
+
+.hero-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.hero-welcome {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 20px;
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+.hero-lede {
+  font-size: 15px;
+  color: var(--ink-2);
+  line-height: 1.7;
+  max-width: 50ch;
+}
+.hero-eigenkapital {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 17px;
+  color: var(--blue);
+  line-height: 1.5;
+  padding: 16px 20px;
+  border-left: 3px solid var(--amber);
+  background: rgba(22,57,99,.04);
+  max-width: 50ch;
+}
+.hero-ctas { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.btn-primary {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  background: var(--blue);
+  color: var(--cream);
+  transition: background .25s, color .25s;
+  display: inline-block;
+}
+.btn-primary:hover { background: var(--amber); color: var(--ink); }
+
+/* Hero rechts: Dossier + Siegel */
+.hero-right {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+.hero-image-wrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: .18;
+  filter: grayscale(40%);
+}
+
+/* Dossier Karte */
+.dossier {
+  position: relative;
+  width: 360px;
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  background: rgba(251,247,238,.92);
+  padding: 28px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 24px 60px -20px rgba(22,57,99,.22);
+  margin-top: 48px;
+}
+.dossier .hdr { display: flex; justify-content: space-between; align-items: center; }
+.dossier .stamp {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+  padding: 4px 8px;
+  transform: rotate(-1.5deg);
+}
+.dossier .ttl {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 26px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.dossier .rows { display: flex; flex-direction: column; gap: 0; margin-top: 4px; }
+.dossier .r {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 12px;
+  font-size: 13px;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--rule);
+}
+.dossier .r:last-child { border: none; }
+.dossier .k {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-top: 2px;
+}
+.dossier .v { color: var(--ink-2); line-height: 1.4; }
+
+/* Spinning seal ring */
+.seal-ring {
+  position: absolute;
+  right: -100px;
+  bottom: -120px;
+  width: 500px; height: 500px;
+  pointer-events: none;
+  z-index: 1;
+}
+.seal-ring .disc {
+  position: absolute; inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, var(--amber-dim), var(--amber), var(--amber-dim));
+  mask: radial-gradient(circle, transparent 59%, #000 60%, #000 61%, transparent 62%);
+  -webkit-mask: radial-gradient(circle, transparent 59%, #000 60%, #000 61%, transparent 62%);
+  opacity: .4;
+  animation: spin 50s linear infinite;
+}
+.seal-ring svg { position: absolute; inset: 0; animation: spin 70s linear infinite reverse; opacity: .5; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr; padding: 110px 24px 60px; gap: 40px; }
+  .hero-right { justify-content: flex-start; }
+  .seal-ring { display: none; }
+  .dossier { margin-top: 0; width: 100%; }
+}
+@media (max-width: 640px) {
+  .hero-h { font-size: clamp(40px, 12vw, 72px); }
+}
+
+/* ═══════════════════════════════════
+   ÜBER UNS
+═══════════════════════════════════ */
+.about {
+  position: relative;
+  padding: 160px 0;
+  background: var(--paper);
+  border-top: 1px solid var(--rule);
+  overflow: hidden;
+}
+.about-grid {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 80px;
+  align-items: start;
+}
+.about-left { position: sticky; top: 120px; }
+.about-kicker {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--amber-dim);
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.about-kicker::before { content: ""; width: 28px; height: 1px; background: var(--amber-dim); }
+.about-h {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(36px, 5vw, 80px);
+  line-height: .97;
+  letter-spacing: -.025em;
+  color: var(--ink);
+  font-variation-settings: "opsz" 144;
+}
+.about-h i { font-style: italic; color: var(--amber-dim); font-weight: 400; }
+
+/* Datentafel Klaus Heumader */
+.about-plate {
+  margin-top: 48px;
+  padding: 24px;
+  border: 1px solid var(--rule);
+  background: rgba(255,255,255,.5);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.about-plate .cell { display: flex; flex-direction: column; gap: 5px; }
+.about-plate .k {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.about-plate .v {
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.about-plate .v i { font-style: italic; color: var(--amber-dim); }
+
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 16px;
+  color: var(--ink-2);
+  line-height: 1.75;
+}
+.about-drop {
+  font-family: var(--serif);
+  font-size: 22px;
+  line-height: 1.4;
+  font-style: italic;
+  color: var(--ink);
+}
+.about-contact {
+  border-top: 1px dashed var(--rule);
+  padding-top: 20px;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.about-contact a {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: .05em;
+  color: var(--blue);
+  transition: color .3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.about-contact a::before { content: "→"; font-style: normal; color: var(--amber); }
+.about-contact a:hover { color: var(--amber-dim); }
+
+.marginalia {
+  border-top: 1px dashed var(--rule);
+  padding-top: 16px;
+  margin-top: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.marginalia span { padding: 4px 8px; background: rgba(22,57,99,.06); color: var(--blue); }
+
+@media (max-width: 960px) {
+  .about-grid { grid-template-columns: 1fr; gap: 48px; }
+  .about-left { position: relative; top: 0; }
+}
+
+/* ═══════════════════════════════════
+   LEISTUNGEN
+═══════════════════════════════════ */
+.leist {
+  position: relative;
+  padding: 160px 0;
+  background: var(--blue);
+  color: var(--cream);
+  border-top: 1px solid var(--rule);
+  overflow: hidden;
+}
+.leist::before {
+  content: "";
+  position: absolute; inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(246,240,228,.06), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(246,240,228,.04), transparent 50%);
+}
+
+.leist-head {
+  max-width: var(--max-w);
+  margin: 0 auto 80px;
+  padding: 0 var(--pad-x);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: end;
+  position: relative;
+}
+.leist-kicker {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 20px;
+}
+.leist-h {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(36px, 5vw, 88px);
+  line-height: .97;
+  letter-spacing: -.025em;
+  color: var(--cream);
+  font-variation-settings: "opsz" 144;
+}
+.leist-h i { font-style: italic; color: var(--amber); font-weight: 400; }
+.leist-count {
+  text-align: right;
+}
+.leist-count .mono { color: rgba(246,240,228,.6); margin-bottom: 4px; }
+.leist-count .nr {
+  font-family: var(--serif);
+  font-size: 72px;
+  line-height: 1;
+  color: var(--amber);
+  font-style: italic;
+  font-variation-settings: "opsz" 144;
+}
+
+/* Cards Grid */
+.cards {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+}
+.card {
+  background: var(--blue-2);
+  border: 1px solid rgba(246,240,228,.1);
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 280px;
+  transition: transform .45s cubic-bezier(.2,.7,.3,1), border-color .35s, background .35s;
+  cursor: default;
+}
+.card:hover { transform: translateY(-5px); border-color: var(--amber); background: #143155; }
+.card::after {
+  content: "";
+  position: absolute;
+  right: -40px; top: -40px;
+  width: 110px; height: 110px;
+  background: radial-gradient(circle at center, var(--amber), transparent 65%);
+  opacity: 0;
+  transition: opacity .5s;
+  pointer-events: none;
+}
+.card:hover::after { opacity: .22; }
+.card .file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(246,240,228,.55);
+}
+.card .file .nr { color: var(--amber); }
+.card .file .stamp {
+  border: 1px solid var(--amber);
+  color: var(--amber);
+  padding: 3px 7px;
+  transform: rotate(-1.5deg);
+  font-size: 9px;
+}
+.card .h {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(22px, 2.5vw, 32px);
+  line-height: 1.1;
+  letter-spacing: -.01em;
+  color: var(--cream);
+  margin-top: auto;
+}
+.card.c1 { grid-column: span 7; }
+.card.c2 { grid-column: span 5; }
+.card.c3 { grid-column: span 5; }
+.card.c4 { grid-column: span 7; }
+.card.c5 { grid-column: span 12; min-height: 180px; }
+.card.c5 .h { font-size: clamp(18px, 2vw, 26px); }
+
+/* Makler-Hinweis unter den Cards */
+.leist-hinweis {
+  max-width: var(--max-w);
+  margin: 56px auto 0;
+  padding: 0 var(--pad-x);
+}
+.leist-hinweis-inner {
+  border-left: 3px solid var(--amber);
+  padding: 22px 32px;
+  background: rgba(255,255,255,.06);
+  font-family: var(--serif);
+  font-size: clamp(17px, 1.8vw, 22px);
+  font-style: italic;
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.55;
+  max-width: 78ch;
+}
+.leist-hinweis-inner strong {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--amber);
+}
+
+/* Fuhrpark-Bereich */
+.fuhrpark {
+  max-width: var(--max-w);
+  margin: 80px auto 0;
+  padding: 0 var(--pad-x);
+}
+.fuhrpark-inner {
+  border: 1px solid rgba(246,240,228,.18);
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.fuhrpark-inner::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 0% 50%, rgba(200,150,58,.08), transparent 60%);
+  pointer-events: none;
+}
+.fuhrpark-left { position: relative; }
+.fuhrpark-kicker { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--amber); margin-bottom: 16px; }
+.fuhrpark-h {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(28px, 3.5vw, 56px);
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--cream);
+  font-variation-settings: "opsz" 144;
+}
+.fuhrpark-h i { font-style: italic; color: var(--amber); }
+.fuhrpark-claim {
+  margin-top: 28px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--amber);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.fuhrpark-claim::before { content: ""; width: 28px; height: 1px; background: var(--amber); }
+.fuhrpark-right {
+  font-size: 15px;
+  color: rgba(246,240,228,.85);
+  line-height: 1.75;
+}
+
+@media (max-width: 960px) {
+  .cards { grid-template-columns: 1fr; }
+  .card { grid-column: span 1 !important; min-height: auto; }
+  .fuhrpark-inner { grid-template-columns: 1fr; gap: 32px; padding: 32px; }
+  .leist-head { grid-template-columns: 1fr; }
+  .leist-count { display: none; }
+}
+
+/* ═══════════════════════════════════
+   REFERENZEN
+═══════════════════════════════════ */
+.refs {
+  position: relative;
+  padding: 100px 0;
+  background: var(--cream);
+  border-top: 1px solid var(--rule);
+  overflow: hidden;
+}
+.refs-head {
+  max-width: var(--max-w);
+  margin: 0 auto 56px;
+  padding: 0 var(--pad-x);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.refs-h {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(28px, 4vw, 52px);
+  letter-spacing: -.015em;
+  line-height: 1;
+  font-variation-settings: "opsz" 144;
+}
+.refs-h i { font-style: italic; color: var(--amber-dim); }
+
+/* Marquee mit Logo-Bildern — JS-gesteuert, zeitbasierter Modulo-Loop */
+.refs-marquee-clip {
+  overflow: hidden;
+}
+.refs-marquee-belt {
+  display: flex;
+  will-change: transform;
+}
+.refs-set {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  flex-shrink: 0;
+  padding-right: 64px; /* Nahtabstand zwischen Set1-Ende und Set2-Start */
+}
+.refs-logo-link {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: opacity .35s, transform .35s;
+}
+.refs-logo-link:hover { opacity: .75; transform: scale(.97); }
+.refs-logo {
+  height: 48px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(.8);
+  opacity: .7;
+  display: block;
+  transition: filter .35s, opacity .35s;
+  pointer-events: none;
+}
+.refs-logo-link:hover .refs-logo { filter: grayscale(0%) contrast(1); opacity: 1; }
+.refs-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--amber);
+  flex-shrink: 0;
+  opacity: .65;
+}
+
+/* ═══════════════════════════════════
+   KONTAKT
+═══════════════════════════════════ */
+.kon {
+  position: relative;
+  padding: 160px 0 80px;
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 1px solid var(--rule);
+}
+.kon-inner { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad-x); }
+.kon-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: end;
+  margin-bottom: 80px;
+}
+.kon-h {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(48px, 8vw, 144px);
+  line-height: .9;
+  letter-spacing: -.03em;
+  font-variation-settings: "opsz" 144;
+}
+.kon-h i { font-style: italic; color: var(--amber-dim); font-weight: 400; }
+.kon-side .mono { color: var(--dim); }
+.kon-lede {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.4;
+  color: var(--ink-2);
+  margin-top: 16px;
+  max-width: 40ch;
+}
+
+/* Kontakt-Spalten */
+.kon-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+.kon-col {
+  padding: 40px 28px;
+  border-right: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.kon-col:last-child { border-right: none; }
+.kon-col .tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.kon-col .city {
+  font-family: var(--serif);
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: .95;
+  letter-spacing: -.015em;
+  font-variation-settings: "opsz" 144;
+}
+.kon-col .city i { font-style: italic; color: var(--amber-dim); }
+.kon-col .addr {
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+.kon-col .lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-family: var(--mono);
+  letter-spacing: .03em;
+}
+.kon-col .lines a {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 3px;
+  width: fit-content;
+  transition: border-color .3s, color .3s;
+}
+.kon-col .lines a:hover { border-color: var(--amber-dim); color: var(--blue); }
+.kon-col .hours {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px 18px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-2);
+}
+.kon-col .hours dt {
+  color: var(--muted);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-size: 10px;
+  padding-top: 1px;
+}
+.kon-col .ust {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .05em;
+  margin-top: auto;
+  border-top: 1px dashed var(--rule);
+  padding-top: 14px;
+}
+
+@media (max-width: 860px) {
+  .kon-head { grid-template-columns: 1fr; gap: 24px; }
+  .kon-cols { grid-template-columns: 1fr; }
+  .kon-col { border-right: none; border-bottom: 1px solid var(--rule); }
+  .kon-col:last-child { border-bottom: none; }
+}
+
+/* ═══════════════════════════════════
+   FOOTER
+═══════════════════════════════════ */
+footer {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 0 0 40px;
+}
+.colophon {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 64px var(--pad-x) 0;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+.f-brand {
+  font-family: var(--serif);
+  font-size: clamp(48px, 6vw, 80px);
+  line-height: .9;
+  letter-spacing: -.025em;
+  font-variation-settings: "opsz" 144;
+}
+.f-brand i { font-style: italic; color: var(--amber); }
+.f-note {
+  font-size: 13px;
+  color: rgba(246,240,228,.65);
+  max-width: 34ch;
+  margin-top: 16px;
+  line-height: 1.6;
+}
+.colophon h5 {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: rgba(246,240,228,.45);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.colophon ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.colophon a { transition: color .3s; }
+.colophon a:hover { color: var(--amber); }
+.colophon button {
+  background: none;
+  border: none;
+  color: rgba(246,240,228,.85);
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+  text-align: left;
+  transition: color .3s;
+  padding: 0;
+}
+.colophon button:hover { color: var(--amber); }
+
+.f-legal {
+  margin-top: 48px;
+  max-width: var(--max-w);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px var(--pad-x) 0;
+  border-top: 1px solid rgba(246,240,228,.1);
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgba(246,240,228,.4);
+}
+@media (max-width: 860px) {
+  .colophon { grid-template-columns: 1fr 1fr; }
+  .f-legal { flex-direction: column; gap: 8px; }
+}
+@media (max-width: 480px) {
+  .colophon { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════
+   MODALS (Impressum / Datenschutz)
+═══════════════════════════════════ */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15,34,56,.75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 200;
+  overflow-y: auto;
+  padding: 40px 20px;
+}
+.modal-overlay.open { display: flex; justify-content: center; align-items: flex-start; }
+.modal-box {
+  background: var(--paper);
+  max-width: 760px;
+  width: 100%;
+  padding: 48px;
+  position: relative;
+  border: 1px solid var(--rule);
+  margin: auto;
+}
+.modal-close {
+  position: absolute;
+  top: 20px; right: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 8px 12px;
+  transition: color .3s;
+}
+.modal-close:hover { color: var(--blue); }
+.modal-box h2 {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin-bottom: 32px;
+  font-variation-settings: "opsz" 144;
+}
+.modal-box h3 {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-top: 28px;
+  margin-bottom: 10px;
+}
+.modal-box h4 {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+.modal-box p {
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+.modal-box address {
+  font-style: normal;
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.modal-box hr {
+  border: none;
+  border-top: 1px dashed var(--rule);
+  margin: 24px 0;
+}
+</style>
+</head>
+<body>
+
+<!-- ████ Scroll-Progress ████ -->
+<div class="prog" id="prog"></div>
+
+<!-- ████ NAVIGATION ████ -->
+<div class="chrome">
+  <div class="chrome-row">
+    <a href="#top" class="wm" aria-label="KH Leasing – Startseite">
+      <!-- Logo aus bilder-index.md: headline-e1455879211439.png -->
+      <!-- TODO: Nach lokalem Download → src="../logo/headline-e1455879211439.png" -->
+      <img
+        src="https://kh-leasing.de/wp-content/uploads/2016/02/headline-e1455879211439.png"
+        alt="KH Leasing"
+        class="logo-img"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+      >
+      <span class="seal" style="display:none;"></span>
+    </a>
+
+    <nav class="nav-c" aria-label="Hauptnavigation">
+      <a href="#ueber-uns" data-n="01 /">Über uns</a>
+      <a href="#leistungen" data-n="02 /">Leistungen</a>
+      <a href="#referenzen" data-n="03 /">Referenzen</a>
+      <a href="#kontakt" data-n="04 /">Kontakt</a>
+    </nav>
+
+    <div class="chrome-cta">
+      <span class="hours">Mo–Do 8–18 · Fr 8–13</span>
+      <a href="#kontakt" class="btn-nav">Kontakt</a>
+    </div>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+  <a href="#ueber-uns" class="mob-link">Über uns</a>
+  <a href="#leistungen" class="mob-link">Leistungen</a>
+  <a href="#referenzen" class="mob-link">Referenzen</a>
+  <a href="#kontakt" class="mob-link">Kontakt</a>
+  <div class="m-contact">
+    <span>Mo–Do: 8–18 Uhr · Fr: 8–13 Uhr</span>
+    <a href="tel:+4981933346917">+49 (0) 8193-3346917</a>
+    <a href="mailto:heumader@kh-leasing.de">heumader@kh-leasing.de</a>
+  </div>
+</nav>
+
+
+<!-- ████ HERO ████ -->
+<!-- H1 + 4 Paragraphen 1:1 aus home.md -->
+<header class="hero" id="top">
+
+  <div class="hero-left">
+    <!-- Kicker: Topbar-Text aus home.md / logo-info.md -->
+    <div class="hero-kicker">Vertriebsbüro Klaus Heumader</div>
+
+    <!-- H1 aus home.md: VERTRIEBSBÜRO KLAUS HEUMADER (editorial gesplittet) -->
+    <h1 class="hero-h" id="heroH">
+      <span class="line"><span>Vertriebs</span></span>
+      <span class="line"><span>büro <i>Klaus</i></span></span>
+      <span class="line"><span>Heumader.</span></span>
+    </h1>
+
+    <!-- Paragraphen 1–4 aus home.md, exakt -->
+    <div class="hero-body">
+      <!-- Paragraph 1 aus home.md -->
+      <p class="hero-welcome reveal">Ihre KH Leasing heißt Sie herzlich Willkommen!</p>
+
+      <!-- Paragraph 2 aus home.md -->
+      <p class="hero-lede reveal d1">Wir kümmern uns um Sie und Ihre Anliegen: Kompetent, zuverlässig, herstellerunabhängig und branchenunabhängig. Wir bieten ein umfangreiches Leistungsspektrum zu starken Konditionen.</p>
+
+      <!-- Paragraph 3 aus home.md – visuell hervorgehoben -->
+      <p class="hero-eigenkapital reveal d2">Schonen Sie Ihr Eigenkapital! Langfristige und kapitalintensive Investitionen schränken Sie im Geschäftsalltag ein. Durch Leasing steigern Sie Ihre Effizienz und Flexibilität bei gleichzeitig minimalem Risiko.</p>
+
+      <!-- Paragraph 4 aus home.md -->
+      <p class="hero-lede reveal d3">Wir finden mit Ihnen zusammen die passende Lösung für Sie – je nach Ihrem individuellem Bedürfnis. Wir freuen uns auf Sie!</p>
+    </div>
+
+    <!-- CTA aus home.md: Button-Text "Kontakt", Zeiten "Mo-Do: 8–18 Uhr / Fr: 8-13 Uhr" -->
+    <div class="hero-ctas reveal d4">
+      <a href="#kontakt" class="btn-primary">Kontakt</a>
+    </div>
+  </div>
+
+  <!-- Rechte Spalte: Dossier-Karte + Siegel-Ring -->
+  <div class="hero-right">
+
+    <!-- Hintergrundbild aus bilder-index.md: home-bild.jpg -->
+    <!-- TODO: Nach lokalem Download → src="../bilder/home-bild.jpg" -->
+    <div class="hero-image-wrap" aria-hidden="true">
+      <img
+        src="https://kh-leasing.de/wp-content/uploads/2016/02/home-bild.jpg"
+        alt="KH Leasing"
+        loading="lazy"
+      >
+    </div>
+
+    <!-- Dossier-Karte: Daten aus kontakt.md / ueber-uns.md -->
+    <div class="dossier reveal d2">
+      <div class="hdr">
+        <span class="mono">Dossier · 001</span>
+        <span class="stamp">Vertriebsbüro</span>
+      </div>
+      <div class="ttl">KH Leasing<br>— im Überblick.</div>
+      <div class="rows">
+        <!-- Daten 1:1 aus kontakt.md / ueber-uns.md -->
+        <div class="r">
+          <div class="k">Inhaber</div>
+          <div class="v">Klaus Heumader</div>
+        </div>
+        <div class="r">
+          <div class="k">Tätigkeit</div>
+          <div class="v">Selbständiger Leasingmakler</div>
+        </div>
+        <div class="r">
+          <div class="k">Ausrichtung</div>
+          <div class="v">Herstellerunabhängig · Branchenunabhängig</div>
+        </div>
+        <div class="r">
+          <div class="k">Selbständig seit</div>
+          <div class="v">2010</div>
+        </div>
+        <div class="r">
+          <div class="k">Standort</div>
+          <div class="v">Eresing · Bayern</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rotierendes Siegel-Element (dekorativ) -->
+    <div class="seal-ring" aria-hidden="true">
+      <div class="disc"></div>
+      <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="circ" d="M 250,250 m -200,0 a 200,200 0 1,1 400,0 a 200,200 0 1,1 -400,0"/>
+        </defs>
+        <text fill="#163963" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="5">
+          <textPath href="#circ">KH LEASING · HERSTELLERUNABHÄNGIG · BRANCHENUNABHÄNGIG · SEIT 2010 · </textPath>
+        </text>
+      </svg>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- ████ ÜBER UNS ████ -->
+<!-- H2 + Bio-Text + Kontakt 1:1 aus ueber-uns.md -->
+<section class="about" id="ueber-uns" aria-labelledby="about-h">
+
+  <div class="about-grid">
+    <div class="about-left">
+      <!-- Kicker: Seitentyp aus sitemap.md -->
+      <div class="about-kicker">Über Uns</div>
+
+      <!-- Abschnitts-Headline aus ueber-uns.md -->
+      <h2 class="about-h" id="about-h">
+        Langjährige<br>
+        Erfahrung in<br>
+        Beratung und<br>
+        <i>Finanzierung</i>
+      </h2>
+
+      <!-- Datentafel mit Fakten aus ueber-uns.md -->
+      <div class="about-plate">
+        <div class="cell">
+          <div class="k">Selbständig seit</div>
+          <div class="v"><i>2010</i></div>
+        </div>
+        <div class="cell">
+          <div class="k">Branche</div>
+          <div class="v"><i>Leasing</i></div>
+        </div>
+        <div class="cell">
+          <div class="k">Herstellerbindung</div>
+          <div class="v"><i>keine</i></div>
+        </div>
+        <div class="cell">
+          <div class="k">Wirtschaftsgüter</div>
+          <div class="v"><i>mobil</i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-right">
+      <!-- Fließtext 1:1 aus ueber-uns.md — KEINE Veränderung -->
+      <p class="about-drop reveal">
+        Ich, Klaus Heumader, geb. 1971, verh. 3 Kinder, bin seit mehr als 10 Jahren in der Leasingbranche tätig.
+      </p>
+      <p class="reveal d1">
+        Ich weiß um die Bedürfnisse meiner Kunden und erkenne Potentiale, um diese für den Kunden zu mobilisieren. Aufgrund meiner mehrjährigen Erfahrung kann ich Ihnen ein Optimum an Kompetenz und Beratungsstärke zusichern.
+      </p>
+      <p class="reveal d2">
+        Seit 2010 bin ich selbständiger Leasingmakler für mobile Wirtschaftsgüter und führe mein eigenes Unternehmen. Ich bringe Sie und Ihr Unternehmen auf Erfolgskurs – mit Ihrem eigenen individuellen Finanzierungsmodell.
+      </p>
+      <p class="reveal d3">Ich freue mich auf Ihren Kontakt.</p>
+
+      <!-- Kontaktdaten aus ueber-uns.md -->
+      <div class="about-contact reveal d4">
+        <a href="tel:+4915127578909">+49 151 27 57 89 09</a>
+        <a href="mailto:heumader@kh-leasing.de">heumader@kh-leasing.de</a>
+      </div>
+
+      <!-- Schlagwörter aus home.md (Para 2: Kompetent, zuverlässig, herstellerunabhängig, branchenunabhängig) -->
+      <div class="marginalia reveal">
+        <span>Kompetent</span>
+        <span>Zuverlässig</span>
+        <span>Herstellerunabhängig</span>
+        <span>Branchenunabhängig</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ████ LEISTUNGEN ████ -->
+<!-- H2 + 5 Services + Hinweis + Fuhrpark 1:1 aus leistungen.md -->
+<section class="leist" id="leistungen" aria-labelledby="leist-h">
+
+  <div class="leist-head">
+    <div>
+      <div class="leist-kicker reveal">Leistungen</div>
+      <!-- Abschnitts-Headline aus leistungen.md -->
+      <h2 class="leist-h reveal d1" id="leist-h">
+        Unsere Leistungen<br>für <i>Sie:</i>
+      </h2>
+    </div>
+    <div class="leist-count reveal d2">
+      <div class="mono">Leistungsspektrum</div>
+      <div class="nr">05</div>
+    </div>
+  </div>
+
+  <!-- 5 Leistungen 1:1 aus leistungen.md (Aufzählungsliste) -->
+  <div class="cards" role="list">
+
+    <!-- Leistung 1 aus leistungen.md -->
+    <article class="card c1 reveal" role="listitem">
+      <div class="file">
+        <span class="nr">Nr. 01</span>
+        <span class="stamp">Mobilien</span>
+      </div>
+      <h3 class="h">Leasing aller mobilen Wirtschaftsgüter mit gängigen Vertragsvarianten</h3>
+    </article>
+
+    <!-- Leistung 2 aus leistungen.md -->
+    <article class="card c2 reveal d1" role="listitem">
+      <div class="file">
+        <span class="nr">Nr. 02</span>
+        <span class="stamp">Finanzierung</span>
+      </div>
+      <h3 class="h">Finanzierung aller Mobilien</h3>
+    </article>
+
+    <!-- Leistung 3 aus leistungen.md -->
+    <article class="card c3 reveal" role="listitem">
+      <div class="file">
+        <span class="nr">Nr. 03</span>
+        <span class="stamp">Bewertung</span>
+      </div>
+      <h3 class="h">Fahrzeugbewertung</h3>
+    </article>
+
+    <!-- Leistung 4 aus leistungen.md -->
+    <article class="card c4 reveal d1" role="listitem">
+      <div class="file">
+        <span class="nr">Nr. 04</span>
+        <span class="stamp">Gutachten</span>
+      </div>
+      <h3 class="h">Unfallgutachten</h3>
+    </article>
+
+    <!-- Leistung 5 aus leistungen.md -->
+    <article class="card c5 reveal" role="listitem">
+      <div class="file">
+        <span class="nr">Nr. 05</span>
+        <span class="stamp">Abwicklung</span>
+      </div>
+      <h3 class="h">Schadensabwicklung</h3>
+    </article>
+
+  </div>
+
+  <!-- Hinweis aus leistungen.md: Maklerverträge -->
+  <div class="leist-hinweis reveal">
+    <p class="leist-hinweis-inner">
+      Aufgrund von Maklerverträgen mit verschiedenen Leasinggesellschaften können wir, die KH-Leasing, Ihnen eine kompetente Beratung bieten. <strong>Lassen Sie sich persönlich beraten!</strong>
+    </p>
+  </div>
+
+  <!-- Fuhrpark-Bereich aus leistungen.md: "Ihr Fuhrpark auf Erfolgskurs!" -->
+  <div class="fuhrpark">
+    <div class="fuhrpark-inner">
+      <div class="fuhrpark-left reveal">
+        <div class="fuhrpark-kicker">Fuhrpark</div>
+        <!-- H3 aus leistungen.md -->
+        <h3 class="fuhrpark-h">
+          Ihr Fuhrpark auf<br>
+          <i>Erfolgskurs!</i>
+        </h3>
+        <!-- Claim aus leistungen.md -->
+        <div class="fuhrpark-claim">Wir bringen Sie auf Erfolgskurs!</div>
+      </div>
+
+      <!-- Fließtext aus leistungen.md — KEINE Veränderung -->
+      <p class="fuhrpark-right reveal d1">
+        Egal ob es sich um Firmenwagen, Nutzfahrzeuge oder ganze Flotten handelt, die auf Sie zugeschnittene Lösung bietet Ihnen ein Maximum an Flexibilität. Sie schonen Ihre Liquidität, Kreditrahmen und/oder Ihr Eigenkapital bei voller Kostenkontrolle und Übersichtlichkeit. Sie können sich um Ihr Kerngeschäft kümmern – wir kümmern uns um Sie und Ihr Leasing.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ████ REFERENZEN ████ -->
+<!-- H4 "Referenzen" + 5 Logos aus home.md / bilder-index.md -->
+<section class="refs" id="referenzen" aria-labelledby="refs-h">
+
+  <div class="refs-head">
+    <!-- H4 aus home.md -->
+    <h2 class="refs-h" id="refs-h">
+      Einige unserer <i>Referenzen.</i>
+    </h2>
+    <span class="mono reveal d1">Auswahl Mittelstand</span>
+  </div>
+
+  <!-- Marquee: 5 Referenz-Logos aus bilder-index.md, verlinkt -->
+  <!-- TODO: Nach lokalem Download → src="../bilder/referenzen_*.png" -->
+  <!-- TODO: href-Attribute mit echten Firmen-URLs befüllen (von Klaus Heumader erfragen) -->
+  <!--
+    Loop-Prinzip: Zwei identische .refs-set Divs nebeneinander.
+    .refs-marquee-belt hat display:flex; width:max-content → Breite = Set1 + Set2.
+    Da Set1 === Set2 ist die Breite exakt 2× eine Set-Breite.
+    Die Animation fährt von translateX(0) bis translateX(-50%) = genau eine Set-Breite.
+    Am Ende sieht es aus wie am Anfang → nahtloser, unterbrechungsfreier Loop.
+  -->
+  <div class="refs-marquee-clip">
+    <div class="refs-marquee-belt">
+
+      <!-- ── Set 1 (sichtbar, Links aktiv) ── -->
+      <div class="refs-set">
+        <a href="#" class="refs-logo-link" aria-label="Dinzler" target="_blank" rel="noopener">
+          <img src="https://kh-leasing.de/wp-content/uploads/2020/06/referenzen_dinzler-2020.png"
+               alt="Dinzler" class="refs-logo">
+        </a>
+        <span class="refs-dot" aria-hidden="true"></span>
+        <a href="#" class="refs-logo-link" aria-label="Jako" target="_blank" rel="noopener">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/02/referenzen_jako-e1455884173338.png"
+               alt="Jako" class="refs-logo">
+        </a>
+        <span class="refs-dot" aria-hidden="true"></span>
+        <a href="#" class="refs-logo-link" aria-label="J7" target="_blank" rel="noopener">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/02/referenzen_j7.png"
+               alt="J7" class="refs-logo">
+        </a>
+        <span class="refs-dot" aria-hidden="true"></span>
+        <a href="#" class="refs-logo-link" aria-label="Pardi" target="_blank" rel="noopener">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/02/referenzen_pardi.png"
+               alt="Pardi" class="refs-logo">
+        </a>
+        <span class="refs-dot" aria-hidden="true"></span>
+        <a href="#" class="refs-logo-link" aria-label="Endress" target="_blank" rel="noopener">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/06/endress-2.png"
+               alt="Endress" class="refs-logo">
+        </a>
+        <span class="refs-dot" aria-hidden="true"></span>
+      </div>
+
+      <!-- ── Set 2 (identische Kopie für nahtlosen Loop, für Screen-Reader versteckt) ── -->
+      <div class="refs-set" aria-hidden="true">
+        <a href="#" class="refs-logo-link" tabindex="-1">
+          <img src="https://kh-leasing.de/wp-content/uploads/2020/06/referenzen_dinzler-2020.png"
+               alt="" class="refs-logo">
+        </a>
+        <span class="refs-dot"></span>
+        <a href="#" class="refs-logo-link" tabindex="-1">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/02/referenzen_jako-e1455884173338.png"
+               alt="" class="refs-logo">
+        </a>
+        <span class="refs-dot"></span>
+        <a href="#" class="refs-logo-link" tabindex="-1">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/02/referenzen_j7.png"
+               alt="" class="refs-logo">
+        </a>
+        <span class="refs-dot"></span>
+        <a href="#" class="refs-logo-link" tabindex="-1">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/02/referenzen_pardi.png"
+               alt="" class="refs-logo">
+        </a>
+        <span class="refs-dot"></span>
+        <a href="#" class="refs-logo-link" tabindex="-1">
+          <img src="https://kh-leasing.de/wp-content/uploads/2016/06/endress-2.png"
+               alt="" class="refs-logo">
+        </a>
+        <span class="refs-dot"></span>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ████ KONTAKT ████ -->
+<!-- CTA + Kontaktdaten 1:1 aus kontakt.md / home.md -->
+<section class="kon" id="kontakt" aria-labelledby="kon-h">
+
+  <div class="kon-inner">
+    <div class="kon-head">
+      <!-- CTA-Headline aus home.md / kontakt.md -->
+      <h2 class="kon-h reveal" id="kon-h">
+        Wir beraten<br>
+        Sie gerne!<br>
+        <i>Anrufen.</i>
+      </h2>
+      <div class="kon-side reveal d1">
+        <div class="mono">Kontakt</div>
+        <!-- CTA-Text aus home.md -->
+        <p class="kon-lede">Rufen Sie uns einfach an!</p>
+      </div>
+    </div>
+
+    <!-- Kontakt-Spalten mit echten Daten aus kontakt.md -->
+    <div class="kon-cols">
+
+      <!-- Spalte 1: Adresse -->
+      <div class="kon-col">
+        <div class="tag">Adresse</div>
+        <!-- Firmenname + Adresse aus kontakt.md -->
+        <div class="city"><i>KH</i><br>Leasing</div>
+        <address class="addr">
+          Vertriebsbüro<br>
+          Hauptstrasse 11<br>
+          86922 Eresing
+        </address>
+        <div class="ust">
+          <!-- USt-IdNr. aus kontakt.md -->
+          USt-IdNr. gemäß § 27 a UStG:<br>
+          DE 270 807 852
+        </div>
+      </div>
+
+      <!-- Spalte 2: Telefon / E-Mail -->
+      <div class="kon-col">
+        <div class="tag">Direkt erreichen</div>
+        <div class="city">Klaus<br><i>Heumader</i></div>
+        <!-- Kontaktdaten aus kontakt.md -->
+        <div class="lines">
+          <a href="tel:+4981933346917">+49 (0) 8193-3346917</a>
+          <a href="tel:+4981933346918">Fax: +49 (0) 8193-3346918</a>
+          <a href="tel:+4915127578909">Mobil: +49 (0) 151 27 57 89 09</a>
+          <a href="mailto:heumader@kh-leasing.de">heumader@kh-leasing.de</a>
+        </div>
+      </div>
+
+      <!-- Spalte 3: Öffnungszeiten -->
+      <div class="kon-col">
+        <div class="tag">Sprechzeiten</div>
+        <div class="city"><i>Offen</i><br>für Sie.</div>
+        <!-- Öffnungszeiten aus home.md / kontakt.md / ueber-uns.md -->
+        <dl class="hours">
+          <dt>Mo — Do</dt><dd>8:00 — 18:00 Uhr</dd>
+          <dt>Freitag</dt><dd>8:00 — 13:00 Uhr</dd>
+        </dl>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ████ FOOTER ████ -->
+<!-- Text 1:1 aus home.md Footer -->
+<footer>
+  <div class="colophon">
+    <div>
+      <div class="f-brand">KH Leasing<i>.</i></div>
+      <!-- Aus logo-info.md: Firmenname + Inhaber + Ausrichtung -->
+      <p class="f-note">Vertriebsbüro Klaus Heumader. Leasing &amp; Finanzierung — herstellerunabhängig und branchenunabhängig.</p>
+    </div>
+
+    <div>
+      <h5>Navigation</h5>
+      <ul>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#leistungen">Leistungen</a></li>
+        <li><a href="#referenzen">Referenzen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Erreichbarkeit</h5>
+      <ul>
+        <!-- Öffnungszeiten aus kontakt.md -->
+        <li>Mo–Do 8–18 Uhr</li>
+        <li>Fr 8–13 Uhr</li>
+        <!-- Kontaktdaten aus kontakt.md -->
+        <li><a href="tel:+4981933346917">+49 (0) 8193-3346917</a></li>
+        <li><a href="mailto:heumader@kh-leasing.de">heumader@kh-leasing.de</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Rechtliches</h5>
+      <!-- Links aus home.md Footer: Impressum | Datenschutz | Cookierichtlinie -->
+      <ul>
+        <li><button onclick="openModal('impressumModal')">Impressum</button></li>
+        <li><button onclick="openModal('datenschutzModal')">Datenschutz</button></li>
+        <li><button onclick="openModal('cookieModal')">Cookierichtlinie</button></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copyright aus home.md Footer -->
+  <div class="f-legal">
+    <div>© Copyright KH Leasing · Klaus Heumader</div>
+    <div>www.kh-leasing.de</div>
+  </div>
+</footer>
+
+
+<!-- ████ MODAL: IMPRESSUM ████ -->
+<!-- Volltext 1:1 aus impressum.md -->
+<div class="modal-overlay" id="impressumModal" role="dialog" aria-modal="true" aria-labelledby="impressum-title">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('impressumModal')" aria-label="Impressum schließen">✕ Schließen</button>
+
+    <h2 id="impressum-title">Impressum</h2>
+
+    <!-- Volltext aus impressum.md — Pflichtangaben nach § 5 TMG -->
+    <h3>Pflichtangaben nach § 5 TeleMedienGesetz (TMG)</h3>
+    <p>Betreiber dieses Online-Angebotes und inhaltlich verantwortlich:</p>
+    <address>
+      Klaus Heumader<br>
+      KH Leasing<br>
+      Klaus Heumader<br>
+      Lechstrasse 30a<br>
+      86937 Scheuring<br>
+      <br>
+      Telefon: +49 (0) 8193-3346917<br>
+      Telefax: +49 (0) 8193-3346918<br>
+      Email: heumader@kh-leasing.de<br>
+      Webadresse: www.kh-leasing.de<br>
+      <br>
+      Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE 270 807 852
+    </address>
+
+    <hr>
+
+    <h3>Fotos, Buttons und Grafiken</h3>
+    <p>Die in dieser Internetpräsenz und in den zum Download angebotenen Informationsbroschüren verwendeten Fotos, Buttons und Grafiken unterliegen dem Urheberrecht der jeweiligen Fotografen und Grafikern bzw. deren Repräsentanten.</p>
+
+    <hr>
+
+    <h3>Haftungsausschluss (Disclaimer)</h3>
+
+    <h4>Haftung für Inhalte</h4>
+    <p>Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.</p>
+
+    <h4>Haftung für Links</h4>
+    <p>Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>
+
+    <h4>Urheberrecht</h4>
+    <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.</p>
+  </div>
+</div>
+
+
+<!-- ████ MODAL: DATENSCHUTZ ████ -->
+<!-- Volltext 1:1 aus datenschutz.md -->
+<div class="modal-overlay" id="datenschutzModal" role="dialog" aria-modal="true" aria-labelledby="datenschutz-title">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('datenschutzModal')" aria-label="Datenschutz schließen">✕ Schließen</button>
+
+    <h2 id="datenschutz-title">Datenschutz</h2>
+
+    <!-- Volltext aus datenschutz.md -->
+    <p>Die Nutzung unserer Webseite ist in der Regel ohne Angabe personenbezogener Daten möglich. Soweit auf unseren Seiten personenbezogene Daten (beispielsweise Name, Anschrift oder eMail-Adressen) erhoben werden, erfolgt dies, soweit möglich, stets auf freiwilliger Basis. Diese Daten werden ohne Ihre ausdrückliche Zustimmung nicht an Dritte weitergegeben.</p>
+    <p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z.B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
+    <p>Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit ausdrücklich widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails, vor.</p>
+
+    <hr>
+
+    <h3>Datenschutzerklärung für die Nutzung von Facebook-Plugins (Like-Button)</h3>
+    <p>Auf unseren Seiten sind Plugins des sozialen Netzwerks Facebook (Facebook Inc., 1601 Willow Road, Menlo Park, California, 94025, USA) integriert. Die Facebook-Plugins erkennen Sie an dem Facebook-Logo oder dem Like-Button (Gefällt mir) auf unserer Seite. Eine Übersicht über die Facebook-Plugins finden Sie hier: http://developers.facebook.com/docs/plugins/.</p>
+    <p>Wenn Sie unsere Seiten besuchen, wird über das Plugin eine direkte Verbindung zwischen Ihrem Browser und dem Facebook-Server hergestellt. Facebook erhält dadurch die Information, dass Sie mit Ihrer IP-Adresse unsere Seite besucht haben. Wenn Sie den Facebook Like-Button anklicken während Sie in Ihrem Facebook-Account eingeloggt sind, können Sie die Inhalte unserer Seiten auf Ihrem Facebook-Profil verlinken. Dadurch kann Facebook den Besuch unserer Seiten Ihrem Benutzerkonto zuordnen. Wir weisen darauf hin, dass wir als Anbieter der Seiten keine Kenntnis vom Inhalt der übermittelten Daten sowie deren Nutzung durch Facebook erhalten. Weitere Informationen hierzu finden Sie in der Datenschutzerklärung von facebook unter http://de-de.facebook.com/policy.php</p>
+    <p>Wenn Sie nicht wünschen, dass Facebook den Besuch unserer Seiten Ihrem Facebook-Nutzerkonto zuordnen kann, loggen Sie sich bitte aus Ihrem Facebook-Benutzerkonto aus.</p>
+
+    <hr>
+
+    <h3>Datenschutzerklärung für die Nutzung von Google Analytics</h3>
+    <p>Diese Website benutzt Google Analytics, einen Webanalysedienst der Google Inc. (Google). Google Analytics verwendet sog. Cookies, Textdateien, die auf Ihrem Computer gespeichert werden und die eine Analyse der Benutzung der Website durch Sie ermöglichen. Die durch den Cookie erzeugten Informationen über Ihre Benutzung dieser Website werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert.</p>
+    <p>Im Falle der Aktivierung der IP-Anonymisierung auf dieser Webseite wird Ihre IP-Adresse von Google jedoch innerhalb von Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zuvor gekürzt. Nur in Ausnahmefällen wird die volle IP-Adresse an einen Server von Google in den USA übertragen und dort gekürzt.</p>
+    <p>Im Auftrag des Betreibers dieser Website wird Google diese Informationen benutzen, um Ihre Nutzung der Website auszuwerten, um Reports über die Websiteaktivitäten zusammenzustellen und um weitere mit der Websitenutzung und der Internetnutzung verbundene Dienstleistungen gegenüber dem Websitebetreiber zu erbringen. Die im Rahmen von Google Analytics von Ihrem Browser übermittelte IP-Adresse wird nicht mit anderen Daten von Google zusammengeführt.</p>
+    <p>Sie können die Speicherung der Cookies durch eine entsprechende Einstellung Ihrer Browser-Software verhindern; wir weisen Sie jedoch darauf hin, dass Sie in diesem Fall gegebenenfalls nicht sämtliche Funktionen dieser Website vollumfänglich werden nutzen können. Sie können darüber hinaus die Erfassung der durch das Cookie erzeugten und auf Ihre Nutzung der Website bezogenen Daten (inkl. Ihrer IP-Adresse) an Google sowie die Verarbeitung dieser Daten durch Google verhindern, indem sie das unter dem folgenden Link verfügbare Browser-Plugin herunterladen und installieren: http://tools.google.com/dlpage/gaoptout?hl=de.</p>
+
+    <hr>
+
+    <h3>Datenschutzerklärung für die Nutzung von Google +1</h3>
+    <h4>Erfassung und Weitergabe von Informationen:</h4>
+    <p>Mithilfe der Google +1-Schaltfläche können Sie Informationen weltweit veröffentlichen. über die Google +1-Schaltfläche erhalten Sie und andere Nutzer personalisierte Inhalte von Google und unseren Partnern. Google speichert sowohl die Information, dass Sie für einen Inhalt +1 gegeben haben, als auch Informationen über die Seite, die Sie beim Klicken auf +1 angesehen haben. Ihre +1 können als Hinweise zusammen mit Ihrem Profilnamen und Ihrem Foto in Google-Diensten, wie etwa in Suchergebnissen oder in Ihrem Google-Profil, oder an anderen Stellen auf Websites und Anzeigen im Internet eingeblendet werden. Google zeichnet Informationen über Ihre +1-Aktivitäten auf, um die Google-Dienste für Sie und andere zu verbessern. Um die Google +1-Schaltfläche verwenden zu können, benötigen Sie ein weltweit sichtbares, öffentliches Google-Profil, das zumindest den für das Profil gewählten Namen enthalten muss. Dieser Name wird in allen Google-Diensten verwendet. In manchen Fällen kann dieser Name auch einen anderen Namen ersetzen, den Sie beim Teilen von Inhalten über Ihr Google-Konto verwendet haben. Die Identität Ihres Google-Profils kann Nutzern angezeigt werden, die Ihre E-Mail-Adresse kennen oder über andere identifizierende Informationen von Ihnen verfügen.</p>
+    <h4>Verwendung der erfassten Informationen:</h4>
+    <p>Neben den oben erläuterten Verwendungszwecken werden die von Ihnen bereitgestellten Informationen gemäß den geltenden Google-Datenschutzbestimmungen genutzt.</p>
+  </div>
+</div>
+
+
+<!-- ████ MODAL: COOKIERICHTLINIE ████ -->
+<!-- Aus cookierichtlinie.md — Kurzhinweis -->
+<div class="modal-overlay" id="cookieModal" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('cookieModal')" aria-label="Cookierichtlinie schließen">✕ Schließen</button>
+    <h2 id="cookie-title">Cookierichtlinie</h2>
+    <p>Diese Seite verwendet Cookies. Weitere Informationen finden Sie in unserer Datenschutzerklärung.</p>
+    <!-- TODO: Volltext cookierichtlinie.md einsetzen falls erweiterter Text vorhanden -->
+  </div>
+</div>
+
+
+<!-- ████ JAVASCRIPT ████ -->
+<script>
+/* ── Scroll-Progress ── */
+const prog = document.getElementById('prog');
+let ticking = false;
+
+function onScroll() {
+  if (ticking) return;
+  ticking = true;
+  requestAnimationFrame(() => {
+    const y = window.scrollY || 0;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if (h > 0) prog.style.width = Math.max(0, Math.min(1, y / h)) * 100 + '%';
+    ticking = false;
+  });
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', onScroll);
+onScroll();
+
+/* ── IntersectionObserver: Reveal-Animationen ── */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+
+document.querySelectorAll('.reveal, .hero-h, .about').forEach(el => io.observe(el));
+
+/* ── Hero H1 Einblend-Animation ── */
+const heroH = document.getElementById('heroH');
+if (heroH) {
+  setTimeout(() => heroH.classList.add('in'), 100);
+}
+
+/* ── Hamburger / Mobile Menu ── */
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const mobileMenu   = document.getElementById('mobileMenu');
+
+if (hamburgerBtn && mobileMenu) {
+  hamburgerBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburgerBtn.classList.toggle('open', isOpen);
+    hamburgerBtn.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  // Mobile Links: Menü nach Klick schließen
+  mobileMenu.querySelectorAll('.mob-link').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburgerBtn.classList.remove('open');
+      hamburgerBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+}
+
+/* ── Modals ── */
+function openModal(id) {
+  const overlay = document.getElementById(id);
+  if (!overlay) return;
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  // Fokus auf Schließen-Button setzen (Accessibility)
+  const closeBtn = overlay.querySelector('.modal-close');
+  if (closeBtn) setTimeout(() => closeBtn.focus(), 50);
+}
+
+function closeModal(id) {
+  const overlay = document.getElementById(id);
+  if (!overlay) return;
+  overlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// Overlay-Klick schließt Modal
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  overlay.addEventListener('click', e => {
+    if (e.target === overlay) closeModal(overlay.id);
+  });
+});
+
+// Escape-Taste schließt Modal
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal-overlay.open').forEach(m => {
+      closeModal(m.id);
+    });
+    // Mobile Menü schließen
+    if (mobileMenu && mobileMenu.classList.contains('open')) {
+      mobileMenu.classList.remove('open');
+      hamburgerBtn.classList.remove('open');
+      hamburgerBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  }
+});
+
+/* ── Smooth scroll aktiver Anker-Link ── */
+const navLinks = document.querySelectorAll('.nav-c a');
+const sections = document.querySelectorAll('section[id], header[id]');
+
+function updateActiveNav() {
+  let current = '';
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 100;
+    if (window.scrollY >= top) current = sec.id;
+  });
+  navLinks.forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + current ? 'var(--blue)' : '';
+  });
+}
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+updateActiveNav();
+
+/* ── Referenzen-Marquee: zeitbasierter Modulo-Loop ──────────────────────────
+   Prinzip: position = -(Zeit × Geschwindigkeit) % set1-Breite
+   Modulo sorgt dafür, dass die Position NIEMALS springt — sie wickelt sich
+   einfach mathematisch sauber zurück. Kein -50%-Trick, keine Breitenmessung
+   beim Start nötig. Startet nach window.load wenn Bilder ihre echten Maße haben.
+   Pause: startTime wird vorgeschoben → Position eingefroren.              */
+(function () {
+  function initMarquee() {
+    var belt = document.querySelector('.refs-marquee-belt');
+    var set1 = belt && belt.querySelector('.refs-set');
+    if (!belt || !set1) return;
+
+    /* CSS-Animation sicherheitshalber deaktivieren */
+    belt.style.animation = 'none';
+
+    var SPEED   = 50;   /* Pixel pro Sekunde                       */
+    var setW    = 0;    /* Breite von Set1 inkl. padding-right     */
+    var startTs = null; /* Referenz-Timestamp für Zeitmessung      */
+    var lastTs  = 0;
+    var paused  = false;
+
+    function measure() {
+      /* getBoundingClientRect liefert Sub-Pixel-genaue Werte */
+      setW = set1.getBoundingClientRect().width;
+    }
+
+    function tick(ts) {
+      /* Ersten Frame initialisieren */
+      if (!startTs) { startTs = ts; lastTs = ts; }
+
+      /* Im Pause-Modus: startTs vorschalten → elapsed bleibt gleich → keine Bewegung */
+      if (paused) startTs += (ts - lastTs);
+      lastTs = ts;
+
+      /* Breite erst hier messen — Bilder sind jetzt garantiert geladen */
+      if (!setW) measure();
+
+      if (setW > 0) {
+        var elapsed = ts - startTs;                       /* ms seit Start  */
+        var dist    = elapsed * SPEED / 1000;             /* px zurückgelegt */
+        var pos     = -(dist % setW);                     /* Modulo = Loop  */
+        belt.style.transform = 'translateX(' + pos + 'px)';
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    /* Pause bei Hover */
+    var clip = belt.parentElement;
+    if (clip) {
+      clip.addEventListener('mouseenter', function () { paused = true;  });
+      clip.addEventListener('mouseleave', function () { paused = false; });
+    }
+
+    /* Nach window.load starten: alle Bilder haben dann echte Maße */
+    requestAnimationFrame(tick);
+  }
+
+  if (document.readyState === 'complete') {
+    initMarquee();
+  } else {
+    window.addEventListener('load', initMarquee);
+  }
+}());
+</script>
+
+</body>
+</html>
